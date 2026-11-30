@@ -1,0 +1,11 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <Button android:id="@+id/monthPrev" android:layout_width="48dp" android:layout_height="44dp" android:text="‹"/>
+        <TextView android:id="@+id/monthTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="November 2026" android:textColor="@color/navy" android:textStyle="bold" android:textSize="20sp"/>
+        <Button android:id="@+id/monthNext" android:layout_width="48dp" android:layout_height="44dp" android:text="›"/>
+    </LinearLayout>
+    <GridLayout android:id="@+id/calendarGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="7" android:rowCount="7" android:layout_marginTop="12dp"/>
+    <TextView android:id="@+id/selectedDateTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tasks for selected date" android:textColor="@color/navy" android:textSize="19sp" android:textStyle="bold" android:layout_marginTop="20dp"/>
+    <LinearLayout android:id="@+id/calendarTaskList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout></ScrollView>

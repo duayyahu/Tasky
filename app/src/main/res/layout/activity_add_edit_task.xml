@@ -1,0 +1,18 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/cream">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+    <TextView android:id="@+id/formHeading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New Task" android:textColor="@color/navy" android:textSize="26sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Title" android:textColor="@color/navy" android:layout_marginTop="18dp"/>
+    <EditText android:id="@+id/inputTitle" android:layout_width="match_parent" android:layout_height="52dp" android:hint="What do you need to do?" android:padding="12dp" android:background="@drawable/bg_card"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notes" android:textColor="@color/navy" android:layout_marginTop="12dp"/>
+    <EditText android:id="@+id/inputNotes" android:layout_width="match_parent" android:layout_height="88dp" android:gravity="top" android:hint="Add details (optional)" android:padding="12dp" android:background="@drawable/bg_card"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" android:textColor="@color/navy" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/chooseDate" android:layout_width="match_parent" android:layout_height="48dp" android:text="Choose date"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Time" android:textColor="@color/navy" android:layout_marginTop="8dp"/>
+    <Button android:id="@+id/chooseTime" android:layout_width="match_parent" android:layout_height="48dp" android:text="Choose time"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Priority" android:textColor="@color/navy" android:layout_marginTop="8dp"/>
+    <Spinner android:id="@+id/spinnerPriority" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_card"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category" android:textColor="@color/navy" android:layout_marginTop="8dp"/>
+    <Spinner android:id="@+id/spinnerCategory" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_card"/>
+    <Button android:id="@+id/saveTask" android:layout_width="match_parent" android:layout_height="52dp" android:text="Add Task" android:textColor="#FFFFFF" android:background="@drawable/bg_orange_button" android:layout_marginTop="20dp"/>
+    <Button android:id="@+id/deleteTask" android:layout_width="match_parent" android:layout_height="48dp" android:text="Delete task" android:visibility="gone"/>
+</LinearLayout></ScrollView>

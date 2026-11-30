@@ -1,0 +1,25 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:clipToPadding="false">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="14dp" android:paddingBottom="112dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="112dp" android:background="@drawable/bg_orange_button" android:padding="18dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="YOUR DAILY PROGRESS" android:textColor="#FFFFE9" android:textSize="11sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/progressCount" android:text="0 of 0 tasks completed" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/progressPercent" android:text="0%" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <EditText android:id="@+id/searchTasks" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="16dp" android:paddingHorizontal="14dp" android:hint="⌕  Search tasks..." android:singleLine="true" android:background="@drawable/bg_card"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:layout_marginTop="12dp">
+        <LinearLayout android:id="@+id/categoryFilters" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/filterAll" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="76dp" android:text="All" />
+            <Button android:id="@+id/filterStudy" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="76dp" android:text="Study"/>
+            <Button android:id="@+id/filterWork" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="76dp" android:text="Work"/>
+            <Button android:id="@+id/filterPersonal" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="76dp" android:text="Personal"/>
+            <Button android:id="@+id/filterShopping" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="76dp" android:text="Shopping"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Today" android:textColor="@color/navy" android:textStyle="bold" android:textSize="19sp" android:layout_marginTop="18dp"/>
+    <LinearLayout android:id="@+id/todayList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Upcoming" android:textColor="@color/navy" android:textStyle="bold" android:textSize="19sp" android:layout_marginTop="16dp"/>
+    <LinearLayout android:id="@+id/upcomingList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    <TextView android:id="@+id/emptyTasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No tasks yet. Tap + to add your first task." android:textColor="@color/muted" android:gravity="center" android:padding="24dp" android:visibility="gone"/>
+</LinearLayout></ScrollView>

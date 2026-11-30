@@ -1,0 +1,6 @@
+<resources>
+    <color name="cream">#FFF8F1</color><color name="orange">#F28C28</color><color name="orange_dark">#D96F16</color>
+    <color name="navy">#202A44</color><color name="muted">#8B909B</color>
+    <color name="card">#FFFFFF</color><color name="line">#EEE8E1</color>
+    <color name="green">#3D9B72</color>
+</resources>

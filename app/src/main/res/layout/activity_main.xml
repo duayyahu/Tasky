@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/cream"
+    android:fitsSystemWindows="true" android:paddingStart="18dp" android:paddingEnd="18dp"
+    android:paddingTop="10dp" android:paddingBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/txtDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MONDAY, NOVEMBER 29" android:textColor="@color/muted" android:textSize="11sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My Tasks" android:textColor="@color/navy" android:textStyle="bold" android:textSize="28sp"/>
+        </LinearLayout>
+        <TextView android:layout_width="42dp" android:layout_height="48dp" android:minWidth="48dp" android:gravity="center" android:text="T" android:textColor="@color/orange" android:textStyle="bold" android:textSize="20sp" android:background="@drawable/bg_card"/>
+    </LinearLayout>
+    <FrameLayout android:id="@+id/sectionContainer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="68dp" android:orientation="horizontal" android:gravity="center" android:background="@drawable/bg_card">
+        <TextView android:id="@+id/navTasks" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:minHeight="48dp" android:text="☷\nTasks" android:textSize="14sp" android:textColor="@color/orange" android:textStyle="bold"/>
+        <TextView android:id="@+id/navCalendar" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:minHeight="48dp" android:text="▦\nCalendar" android:textSize="14sp" android:textColor="@color/muted"/>
+        <TextView android:id="@+id/navStats" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:minHeight="48dp" android:text="◔\nStats" android:textSize="14sp" android:textColor="@color/muted"/>
+    </LinearLayout>
+</LinearLayout>

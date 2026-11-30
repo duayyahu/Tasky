@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="18dp" android:paddingBottom="18dp" android:minHeight="104dp" android:layout_marginTop="10dp" android:background="@drawable/bg_card">
+    <CheckBox android:id="@+id/checkDone" android:layout_width="48dp" android:layout_height="48dp" android:minWidth="48dp" android:minHeight="48dp"
+        android:buttonTint="@color/orange" android:padding="6dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/taskTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Prepare lecture notes" android:textColor="@color/navy" android:textSize="16sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/taskMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Study  •  10:30 AM" android:textColor="@color/muted" android:textSize="13sp" android:layout_marginTop="6dp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/taskPriority" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="High" android:textColor="@color/orange" android:textSize="12sp"/>
+</LinearLayout>
