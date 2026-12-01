@@ -44,4 +44,13 @@ The project follows a simple Android application structure:
 
 Tasky was developed as a university Mobile Programming mini-project to demonstrate Android application development using Java, XML layouts, and SQLite database management.
 
+# Contributors
 
+This project is developed collaboratively as a university group project.
+- Dua  – Team Leader @duayyahu
+- Biyav Doski – @biyavdoski
+- Hadeel Nashwan – @hadeelnashwan17
+- Helii – @ladyhelin2005-del
+- Rejin – @xgrey0
+
+# Tasky – Organize Your Tasks, Manage Your Time, and Stay Productive.
