@@ -15,9 +15,9 @@ The application allows users to create, edit, delete, categorize, and complete t
 
 # Technologies Used
 
-Programming Language: Java
-User Interface: XML
-Database: SQLite
-Database Management: SQLiteOpenHelper
-Development Environment: Android Studio
+- Programming Language: Java
+- User Interface: XML
+- Database: SQLite
+- Database Management: SQLiteOpenHelper
+- Development Environment: Android Studio
   
