@@ -13,5 +13,11 @@ The application allows users to create, edit, delete, categorize, and complete t
 - Search and Filtering: Find tasks and filter them by category.
 - Priority Levels: Assign High, Medium, or Low priority to tasks.
 
+# Technologies Used
 
+Programming Language: Java
+User Interface: XML
+Database: SQLite
+Database Management: SQLiteOpenHelper
+Development Environment: Android Studio
   
