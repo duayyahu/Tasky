@@ -6,7 +6,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     @Override public void onCreate(SQLiteDatabase db){
         db.execSQL("CREATE TABLE tasks (id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT NOT NULL, notes TEXT, date TEXT, time TEXT, priority TEXT, category TEXT, completed INTEGER DEFAULT 0)");
     }
-    @Override public void onUpgrade(SQLiteDatabase db,int oldVersion,int newVersion){db.execSQL("DROP TABLE IF EXISTS tasks");onCreate(db);}
+
 
     @Override public void onUpgrade(SQLiteDatabase db,int oldVersion,int newVersion){db.execSQL("DROP TABLE IF EXISTS tasks");onCreate(db);}
     public long addTask(Task t){ContentValues v=values(t); return getWritableDatabase().insert("tasks",null,v);}
