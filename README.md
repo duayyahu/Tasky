@@ -21,3 +21,27 @@ The application allows users to create, edit, delete, categorize, and complete t
 - Database Management: SQLiteOpenHelper
 - Development Environment: Android Studio
   
+# Project Structure
+
+The project follows a simple Android application structure:
+
+- MainActivity.java – Main application screen and navigation.
+- AddEditTaskActivity.java – Adding, editing, and deleting tasks.
+- Task.java – Task model class.
+- DatabaseHelper.java – SQLite database operations.
+- res/layout/ – XML layouts for the application screens.
+- res/drawable/ – UI backgrounds and drawable resources.
+
+# Installation and Setup
+
+- Clone or download this repository.
+- Open the project in Android Studio.
+- Allow Gradle Sync to complete.
+- Connect an Android device or start an emulator.
+- Run the application.
+
+# Project Purpose
+
+Tasky was developed as a university Mobile Programming mini-project to demonstrate Android application development using Java, XML layouts, and SQLite database management.
+
+
