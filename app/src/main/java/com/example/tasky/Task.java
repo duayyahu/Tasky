@@ -1,3 +1,4 @@
+/* This App Developed By Dua Shaban Mohammed */
 package com.example.tasky;
 public class Task {
     public int id; public String title, notes, date, time, priority, category; public boolean completed;
